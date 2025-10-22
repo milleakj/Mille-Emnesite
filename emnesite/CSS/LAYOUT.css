@@ -1,0 +1,652 @@
+/* ----------- HEADER ------------ */
+.forside1 {
+  display: grid;
+}
+
+.forside1 img {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: auto;
+}
+
+/* HEADER TEXT  */
+.forside1 .caption {
+  grid-area: 1 / 1;
+  place-self: center;
+  font-family: "Barrio", system-ui;
+  font-size: 38px;
+  color: #e17141;
+  text-align: center;
+  padding-bottom: 40px;
+}
+
+.forside1 .paragraph {
+  grid-area: 1 / 1;
+  place-self: center;
+  font-family: "Allison", cursive;
+  font-size: 14px;
+  color: #683d33;
+  text-align: center;
+  padding-top: 20px;
+}
+
+/* ----------- NAVIGATION ------------ */
+.navigation {
+  display: grid;
+  position: relative;
+}
+
+.navigation img {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Center nav on top of image */
+.navigation nav {
+  grid-area: 1 / 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* BUTTON GROUP */
+.nav_knap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* BUTTON STYLE */
+.btn {
+  display: inline-block;
+  background-color: #fff1bf;
+  color: #c85a2d;
+  border: 2px solid #c85a2d;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-family: "Fira Mono", monospace;
+  font-size: 14px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #fee486;
+  color: #683d33;
+  border: 2px solid #683d33;
+  transform: scale(1.05);
+}
+
+/* ----------- VELKOMMEN TIL ------------ */
+.velkommentil {
+  display: grid;
+  place-items: center;
+  background-color: #fffefb;
+  border: 3px solid #155199;
+  border-radius: 12px;
+  width: 70%;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.img_flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.img_flex .utensils {
+  width: 75px;
+  height: auto;
+}
+.img_flex .cake {
+  width: 110px;
+  height: auto;
+}
+.img_flex .pastaplate {
+  width: 100px;
+  height: auto;
+}
+/* ----------- VELKOMMEN TIL ------------ */
+
+/* ----------- OM MIG ------------ */
+.ommig {
+  display: grid;
+  place-items: center;
+  background-color: #fffefb;
+  border: 3px solid #155199;
+  border-radius: 12px;
+  width: 70%;
+  margin: 10px auto;
+  padding: 10px;
+  text-align: center;
+}
+
+.mille_1_1 img {
+  width: 220px;
+  height: auto;
+  border: dotted 8px #155199;
+}
+
+.mysli_1_1 img {
+  width: 220px;
+  height: auto;
+  border: dotted 8px #c85a2d;
+}
+/* ----------- OM MIG ------------ */
+
+/* ----------- Til dig som savner... ------------ */
+.TDSS {
+  background-image: url(/billeder_til_emndesite_webp/IMG_3052_result.webp);
+  place-items: center;
+  width: 70%; /* full width for mobile */
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+  border: 2px solid #8e724a;
+}
+.brød_text {
+  background-color: #fffcf4;
+  border-radius: 60px;
+}
+
+.brød_klickpå p {
+  color: #155199;
+  font-weight: bold;
+}
+.brød_title img {
+  position: center;
+  height: 120px;
+  width: auto;
+}
+
+.brød_knap img {
+  position: center;
+  height: 350px;
+  width: auto;
+}
+.brød_knap:hover {
+  transform: scale(1.05);
+}
+.øl_text {
+  background-color: #fffcf4;
+  border-radius: 60px;
+}
+
+.øl_klickpå p {
+  color: #155199;
+  font-weight: bold;
+}
+.øl_title img {
+  position: center;
+  height: 120px;
+  width: auto;
+}
+
+.øl_knap img {
+  position: center;
+  height: 350px;
+  width: auto;
+}
+
+.øl_knap:hover {
+  transform: scale(1.05);
+}
+
+.mysli_text {
+  background-color: #fffcf4;
+  border-radius: 60px;
+}
+.mysli_klickpå p {
+  color: #155199;
+  font-weight: bold;
+}
+.mysli_title img {
+  position: center;
+  height: 120px;
+  width: auto;
+}
+
+.mysli_knap img {
+  position: center;
+  height: 350px;
+  width: auto;
+}
+
+.mysli_knap:hover {
+  transform: scale(1.05);
+}
+
+/* ----------- Til dig som savner... ------------ */
+
+/* ========= BRØD========== */
+.brød_intro {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  width: 100%;
+  margin: 20px auto;
+}
+
+.brød_intro img {
+  height: 120px;
+  width: auto;
+}
+
+.brød_intro h4 {
+  font-size: 20px;
+  width: 90%;
+}
+
+.tilbage_knap_container {
+  display: flex;
+  justify-content: center;
+  margin-top: -20px;
+}
+
+.tilbage_knap a {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #fff1bf;
+  color: #c85a2d;
+  border: 2px solid hsl(17, 63%, 48%);
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-family: "Fira Mono", monospace;
+  font-size: 15px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.tilbage_knap a:hover {
+  background-color: #fee486;
+  color: #683d33;
+  border: 2px solid #683d33;
+  transform: scale(1.05);
+}
+
+.færdiglavet {
+  border-radius: 12px;
+  width: 80%;
+  margin: 20px auto;
+  padding: 15px;
+  text-align: center;
+  background-color: #ebf5f3;
+  border: solid 2px #683d33;
+}
+
+.færdiglavet h3 {
+  font-size: 28px;
+}
+
+.pita_grid_1_1 img,
+.tortilla_grid_1_1 img,
+.håndværker_grid_1_1 img {
+  height: auto;
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+}
+
+.hjemmebagt {
+  display: grid;
+  place-items: center;
+  background-color: #fffcf0;
+  border: solid 2px #683d33;
+  border-radius: 12px;
+  width: 80%;
+  margin: 20px auto;
+  padding: 15px;
+  text-align: center;
+}
+
+.hjemmebagt h3 {
+  font-size: 26px;
+}
+
+.hjemmebagt p {
+  padding: 0 1em; /* reduced horizontal padding */
+  font-size: 15.5px;
+  line-height: 1.4;
+}
+
+.meyer_havrebrød img {
+  height: auto;
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+}
+
+.meyer_rugbrød img {
+  height: auto;
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+}
+
+/* ========= BRØD========== */
+
+/* ========= MYSLI ========== */
+.mysli_intro {
+  display: grid;
+  place-items: center;
+  width: 70%; /* full width for mobile */
+  margin: 40px auto;
+}
+.mysli_title {
+  position: center;
+  height: 150px;
+  width: auto;
+}
+
+.mysli_img {
+  position: center;
+  height: 350px;
+  width: auto;
+}
+
+/* ========= MYSLI ========== */
+/* ----------- FOOTER ------------ */
+.footer_billede {
+  position: relative;
+  display: grid;
+}
+
+footer img {
+  grid-area: 1/1;
+  width: 100%;
+  height: auto;
+  background: no-repeat;
+}
+
+.footer_text p {
+  position: absolute;
+  top: 50%;
+  bottom: 50%;
+  place-self: center;
+  font-family: "Barriecito", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  color: #683d33;
+}
+
+@media (min-width: 1024px) {
+  /* HEADER TEXT */
+  .forside1 .caption {
+    font-size: 64px;
+    padding-bottom: 60px;
+  }
+
+  .forside1 .paragraph {
+    font-size: 20px;
+    padding-top: 30px;
+  }
+
+  /* NAVIGATION IMAGE */
+  .navigation img {
+    height: 120px;
+  }
+
+  /* BUTTON GROUP */
+  .nav_knap {
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  .btn {
+    font-size: 18px;
+    padding: 12px 24px;
+  }
+
+  /* VELKOMMEN TIL */
+  .velkommentil,
+  .ommig,
+  .TDSS,
+  .brød_intro,
+  .færdiglavet,
+  .hjemmebagt,
+  .mysli_intro {
+    width: 60%;
+    padding: 30px;
+    margin: 60px auto;
+  }
+
+  .velkommentil h3,
+  .ommig h3,
+  .færdiglavet h3,
+  .hjemmebagt h3 {
+    font-size: 36px;
+  }
+
+  .hjemmebagt p {
+    padding: 0 4em;
+    font-size: 18px;
+  }
+
+  .img_flex .utensils {
+    width: 160px;
+  }
+  .img_flex .cake {
+    width: 250px;
+  }
+  .img_flex .pastaplate {
+    width: 230px;
+  }
+
+  .mille_1_1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap; /* allows stacking on smaller screens */
+  }
+
+  .mille_1_1 img {
+    height: 350px;
+    width: auto;
+    flex-shrink: 0;
+    display: block;
+  }
+
+  .mille_1_1 p {
+    flex: 1;
+    min-width: 250px;
+  }
+
+  .mysli_1_1 {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap; /* allows stacking on smaller screens */
+  }
+
+  .mysli_1_1 img {
+    height: 350px;
+    width: auto;
+    flex-shrink: 0;
+    display: block;
+  }
+
+  .mysli_1_1 p {
+    flex: 1;
+    min-width: 250px;
+  }
+
+  /* til dig som savner*/
+
+  .brød_content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .brød_text p {
+    flex: 1;
+    font-size: 26px;
+    font-weight: bold;
+  }
+
+  .brød_knap {
+    flex-shrink: 0;
+  }
+
+  .brød_knap img {
+    height: 340px;
+    margin-top: 0;
+  }
+
+  .øl_content {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .øl_text p {
+    flex: 1;
+    font-size: 26px;
+    font-weight: bold;
+  }
+
+  .øl_knap {
+    flex-shrink: 0;
+  }
+
+  .øl_knap img {
+    height: 380px;
+    margin-top: 0;
+  }
+
+  .mysli_content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .mysli_text p {
+    flex: 1;
+    font-size: 26px;
+    font-weight: bold;
+  }
+
+  .mysli_knap {
+    flex-shrink: 0;
+  }
+
+  .mysli_knap img {
+    height: 320px;
+    margin-top: 0;
+  }
+
+  /* til dig som savner*/
+
+  .brød_title img,
+  .øl_title img,
+  .mysli_title img {
+    height: 150px;
+  }
+
+  /* brød section*/
+
+  .brød_intro h4 {
+    font-size: 28px;
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  .tilbage_knap_container {
+    margin-top: -70px;
+  }
+  .tilbage_knap a {
+    font-size: 20px;
+  }
+
+  .pita_grid_1_1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap; /* allows stacking on smaller screens */
+  }
+
+  .pita_text {
+    flex: 1;
+    min-width: 250px;
+  }
+
+  .pita_grid_1_1 img {
+    height: 270px;
+    width: auto;
+    flex-shrink: 0;
+  }
+
+  .tortilla_grid_1_1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+
+  .tortilla_text {
+    flex: 1;
+    min-width: 250px;
+  }
+
+  .tortilla_grid_1_1 img {
+    height: 230px;
+    width: auto;
+  }
+
+  .håndværker_grid_1_1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap; /* allows stacking on smaller screens */
+  }
+
+  .håndværker_text {
+    flex: 1;
+    min-width: 250px;
+  }
+
+  .håndværker_grid_1_1 img {
+    height: 270px;
+    width: auto;
+  }
+
+  /* brød section*/
+
+  /* MYSLI SECTION */
+  .mysli_title {
+    height: 180px;
+  }
+
+  .mysli_img {
+    height: 400px;
+  }
+
+  .footer_text p {
+    font-size: 40px;
+  }
+}

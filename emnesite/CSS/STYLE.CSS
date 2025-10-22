@@ -1,0 +1,42 @@
+body {
+  display: grid; /* makes the body a grid container */
+  place-items: center; /* centers content horizontally & vertically */
+  min-height: 100vh; /* ensures it fills the full browser height */
+  margin: 0; /* removes default body spacing */
+  background-color: #f8f1e0; /* optional background */
+}
+
+h2 {
+  font-family: "Barriecito", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 48px;
+  color: #683d33;
+  text-align: center;
+}
+
+h3 {
+  font-family: "Barriecito", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 48px;
+  color: #683d33;
+}
+
+p {
+  font-family: "Cutive Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+  padding-left: 2em;
+  padding-right: 2em;
+  color: #683d33;
+}
+
+h4 {
+  font-family: "Barriecito", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 29px;
+  color: #e17141;
+}
